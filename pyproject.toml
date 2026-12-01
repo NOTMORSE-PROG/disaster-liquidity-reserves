@@ -16,7 +16,7 @@ dependencies = ["numpy>=1.24,<3", "scipy>=1.10,<2"]
 [project.optional-dependencies]
 dev = ["pytest>=7,<10", "ruff>=0.5"]
 # Builds, simulates and compiles the quantum circuits (python -m liquidity_reserves.quantum).
-quantum = ["qiskit==2.2.3", "qiskit-aer==0.17.2"]
+quantum = ["qiskit==2.6.2", "qiskit-aer==0.17.2"]
 
 [project.scripts]
 dlr-app = "liquidity_reserves.app.server:main"

@@ -1,7 +1,7 @@
 # Optional: builds, simulates and compiles the quantum circuits
 # (python -m liquidity_reserves.quantum). The app and core tests do not need it.
 -r requirements.txt
-qiskit==2.2.3
+qiskit==2.6.2
 qiskit-aer==0.17.2
 rustworkx==0.18.1
 dill==0.4.1
